@@ -18,6 +18,8 @@ return {
 
     -- DB variables
     local local_pg_tr = "postgres://postgres:postgres@localhost/transactions"
+    local local_pg_notif = "postgres://postgres:postgres@localhost:5432/notification_db"
+    local dev_notif = "postgres://postgres:postgres@worker4-k8s.alseco.kz:31821/notification_db"
     local okup_dev_pg = "postgres://postgres:postgres@worker4-k8s.alseco.kz:31821/okup_base"
     local okup_tst_pg = "postgres://postgres:postgres@worker4-k8s.alseco.kz:31822/okup_base_tst"
     local okup_dev_redis = "redis://worker4-k8s.alseco.kz:31830"
@@ -29,6 +31,8 @@ return {
     vim.g.redis_dev = okup_dev_redis
     vim.g.redis_tst = okup_tst_redis
     vim.g.tr = local_pg_tr
+    vim.g.notif = local_pg_notif
+    vim.g.dev_notif = dev_notif
 
     -- global DBUI connections
     vim.g.dbs = {
